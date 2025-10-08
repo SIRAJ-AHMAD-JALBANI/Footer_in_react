@@ -1,0 +1,53 @@
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #222;
+  color: white;
+  padding: 20px 0;
+  font-family: Arial, sans-serif;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 120px; /* so each column has consistent width */
+}
+
+footer a {
+  display: block;                /* makes link take full width */
+  width: 100%;                   /* 100% width of li */
+  text-decoration: none;
+  color: white;
+  padding: 8px 0;
+  border-radius: 6px;
+  text-align: center;            /* center text */
+  transition: background-color 0.3s ease;
+}
+
+/* 🌟 Hover effect with full width */
+footer a:hover {
+  background-color: rgba(20, 90, 238, 1); /* transparent white background */
+}
+
+.copyright {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #aaa;
+}
+@media (max-width: 560px){
+  footer {
+    display :row;
+  }
+}
